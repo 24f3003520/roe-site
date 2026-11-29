@@ -1,0 +1,15 @@
+order,region,item,qty,price
+A100,East,lassi,8,71
+A101,South,tea,5,73
+A102,South,idli,7,27
+A103,West,idli,7,27
+A104,West,coffee,5,13
+A105,East,lassi,5,71
+A106,North,lassi,1,71
+A107,West,idli,5,27
+A108,South,idli,7,27
+A109,East,lassi,4,71
+A110,East,lassi,3,71
+A111,West,dosa,1,43
+A112,North,lassi,5,71
+A113,West,coffee,2,13
